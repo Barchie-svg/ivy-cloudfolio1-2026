@@ -25,7 +25,7 @@ I enjoy learning new technologies, solving technical problems, and developing pr
 
 ## Live Website
 
-[View My Portfolio](PASTE-YOUR-S3-WEBSITE-LINK-HERE)
+View My Portfolio- http://ivy-cloudfolio1-2026.s3-website.eu-north-1.amazonaws.com
 
 ## Project Structure
 
